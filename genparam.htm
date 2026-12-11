@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Генератор параметров</title>
+</head>
+<body>
+
+<h2>Генератор параметров</h2>
+
+<form action="/" method="post">
+  Ваше имя:<br>
+  <input type="text" name="myname" value="">
+  <br><br>
+
+  Дата и время начала ЗГТ:<br>
+  <input type="datetime-local" name="hrtstart" value="">
+  <br><br>
+
+  Название препарата для ЗГТ:<br>
+  <input type="text" name="drug" value="">
+  <br><br>
+
+  Дозировка:<br>
+  <input type="text" name="doze" value="">
+  <br>Пример: 2 мг
+  <br><br>
+
+  Сколько раз в день:<br>
+  <input type="number" name="perday" min="1" value="">
+  <br><br>
+
+  Дата рождения:<br>
+  <input type="date" name="bday" value="">
+  <br><br>
+
+  <input type="submit" value="Записать в файл">
+</form> 
+
+<p>Данный скрипт записывает нужные параметры в файл genparam.txt (пустые поля не перезаписываются)</p>
+
+</body>
+</html>
